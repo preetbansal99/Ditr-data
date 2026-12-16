@@ -1,0 +1,1783 @@
+{
+  "source": "https://ditrindia.com/",
+  "coverage": {
+    "origin": "https://ditrindia.com/",
+    "prepared_at": "2026-12-16T07:48:15.014898+00:00",
+    "coverage": "partial",
+    "site_fetch_status": "halted by execution environment network policy",
+    "sitemap_seed_urls": 258,
+    "page_snapshots": 116,
+    "sitemap_urls_not_captured": 142,
+    "asset_references": 661,
+    "asset_downloads": 0
+  },
+  "scope": "Public source links and course hierarchy only. Excludes mirrored page bodies and contact or payment details.",
+  "courses": [
+    {
+      "url": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+      "title": "Auxiliary Nursing and Midwifery",
+      "category": "Nursing",
+      "hierarchy": [
+        "Nursing",
+        "Auxiliary Nursing and Midwifery"
+      ],
+      "status": "captured",
+      "order": 1
+    },
+    {
+      "url": "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+      "title": "GNM (General Nursing and Midwifery)",
+      "category": "Nursing",
+      "hierarchy": [
+        "Nursing",
+        "GNM (General Nursing and Midwifery)"
+      ],
+      "status": "no_snapshot",
+      "order": 2
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-nursing/",
+      "title": "B. Sc. Nursing",
+      "category": "Nursing",
+      "hierarchy": [
+        "Nursing",
+        "B. Sc. Nursing"
+      ],
+      "status": "captured",
+      "order": 3
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-nursing/",
+      "title": "M.Sc. Nursing",
+      "category": "Nursing",
+      "hierarchy": [
+        "Nursing",
+        "M.Sc. Nursing"
+      ],
+      "status": "no_snapshot",
+      "order": 4
+    },
+    {
+      "url": "https://ditrindia.com/post-basic-b-sc-nursing/",
+      "title": "Post Basic B. Sc. Nursing",
+      "category": "Nursing",
+      "hierarchy": [
+        "Nursing",
+        "Post Basic B. Sc. Nursing"
+      ],
+      "status": "no_snapshot",
+      "order": 5
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "title": "Diploma in Medical Lab Technology",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Medical Lab Technology"
+      ],
+      "status": "captured",
+      "order": 6
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+      "title": "Diploma In Operation Theatre Technology",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma In Operation Theatre Technology"
+      ],
+      "status": "no_readable_academic_blocks",
+      "order": 7
+    },
+    {
+      "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "title": "DECG (Diploma in ECG Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DECG (Diploma in ECG Technology)"
+      ],
+      "status": "captured",
+      "order": 8
+    },
+    {
+      "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "title": "DOT (Diploma in Ophthalmic Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DOT (Diploma in Ophthalmic Technology)"
+      ],
+      "status": "captured",
+      "order": 9
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "title": "Diploma in Radiography Technology",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Radiography Technology"
+      ],
+      "status": "captured",
+      "order": 10
+    },
+    {
+      "url": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+      "title": "BMLT (Bachelor in Medical Lab Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BMLT (Bachelor in Medical Lab Technology)"
+      ],
+      "status": "captured",
+      "order": 11
+    },
+    {
+      "url": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+      "title": "BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOOT (Bachelor of Optometry and Ophthalmic Technology)"
+      ],
+      "status": "captured",
+      "order": 12
+    },
+    {
+      "url": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+      "title": "BRT (Bachelor of Radiation Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BRT (Bachelor of Radiation Technology)"
+      ],
+      "status": "captured",
+      "order": 13
+    },
+    {
+      "url": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+      "title": "BOT (Bachelor of Occupational Therapy)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOT (Bachelor of Occupational Therapy)"
+      ],
+      "status": "captured",
+      "order": 14
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biotechnology/",
+      "title": "B.Sc. (Biotechnology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Biotechnology)"
+      ],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Biotechnology",
+      "order": 15
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-microbiology/",
+      "title": "B.Sc. (Microbiology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Microbiology)"
+      ],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Microbiology",
+      "order": 16
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biochemistry/",
+      "title": "B.Sc. (Biochemistry)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Biochemistry)"
+      ],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Biochemistry",
+      "order": 17
+    },
+    {
+      "url": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+      "title": "MMLT (Master in Medical Lab. Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MMLT (Master in Medical Lab. Technology)"
+      ],
+      "status": "no_snapshot",
+      "order": 18
+    },
+    {
+      "url": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+      "title": "MOOT (Master of Optometry and Ophthalmic Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MOOT (Master of Optometry and Ophthalmic Technology)"
+      ],
+      "status": "no_snapshot",
+      "order": 19
+    },
+    {
+      "url": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+      "title": "MOT (Master of Occupational Therapy)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MOT (Master of Occupational Therapy)"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "Master of Occupational Therapy",
+      "order": 20
+    },
+    {
+      "url": "https://ditrindia.com/master-of-occupational-therapy/",
+      "title": "Master of Occupational Therapy",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "Master of Occupational Therapy"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "Master of Occupational Therapy",
+      "order": 21
+    },
+    {
+      "url": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+      "title": "MRT (Master of Radiation Technology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MRT (Master of Radiation Technology)"
+      ],
+      "status": "no_snapshot",
+      "order": 22
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-biotechnology/",
+      "title": "M.Sc. (Biotechnology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Biotechnology)"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Biotechnology",
+      "order": 23
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-microbiology/",
+      "title": "M.Sc. (Microbiology)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Microbiology)"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Microbiology",
+      "order": 24
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-biochemistry/",
+      "title": "M.Sc. (Biochemistry)",
+      "category": "Paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Biochemistry)"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Biochemistry",
+      "order": 25
+    },
+    {
+      "url": "https://ditrindia.com/d-pharma/",
+      "title": "D Pharma",
+      "category": "Pharmacy",
+      "hierarchy": [
+        "Pharmacy",
+        "D Pharma"
+      ],
+      "status": "captured",
+      "order": 26
+    },
+    {
+      "url": "https://ditrindia.com/b-pharma/",
+      "title": "B Pharma",
+      "category": "Pharmacy",
+      "hierarchy": [
+        "Pharmacy",
+        "B Pharma"
+      ],
+      "status": "captured",
+      "order": 27
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-arts-ba/",
+      "title": "Bachelor of Arts (BA)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Arts (BA)"
+      ],
+      "status": "captured",
+      "order": 28
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+      "title": "Bachelor of Arts in Journalism and Mass Communication",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Arts in Journalism and Mass Communication"
+      ],
+      "status": "captured",
+      "order": 29
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+      "title": "Bachelor of Library and Information Science (BLIS)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Library and Information Science (BLIS)"
+      ],
+      "status": "captured",
+      "order": 30
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+      "title": "Bachelor of Business Administration (BBA)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Business Administration (BBA)"
+      ],
+      "status": "captured",
+      "order": 31
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+      "title": "Bachelor of Commerce (B.Com)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Commerce (B.Com)"
+      ],
+      "status": "captured",
+      "order": 32
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-commerce-honors/",
+      "title": "Bachelor of Commerce (Honors)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Commerce (Honors)"
+      ],
+      "status": "captured",
+      "order": 33
+    },
+    {
+      "url": "https://ditrindia.com/master-of-business-administration/",
+      "title": "Master of Business Administration",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration"
+      ],
+      "status": "no_snapshot",
+      "order": 34
+    },
+    {
+      "url": "https://ditrindia.com/master-of-arts-ma/",
+      "title": "Master of Arts (MA)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts (MA)"
+      ],
+      "status": "no_snapshot",
+      "order": 35
+    },
+    {
+      "url": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+      "title": "Master of Library and Information Science (MLIS)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Library and Information Science (MLIS)"
+      ],
+      "status": "no_snapshot",
+      "order": 36
+    },
+    {
+      "url": "https://ditrindia.com/master-of-arts-in-home-science/",
+      "title": "Master of Arts in Home Science",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Home Science"
+      ],
+      "status": "no_snapshot",
+      "order": 37
+    },
+    {
+      "url": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+      "title": "MA in Journalism and Mass Communication",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "MA in Journalism and Mass Communication"
+      ],
+      "status": "no_snapshot",
+      "order": 38
+    },
+    {
+      "url": "https://ditrindia.com/master-of-commerce-m-com/",
+      "title": "Master of Commerce (M.Com)",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Commerce (M.Com)"
+      ],
+      "status": "no_snapshot",
+      "order": 39
+    },
+    {
+      "url": "https://ditrindia.com/master-of-arts-in-public-administration/",
+      "title": "Master of Arts in Public Administration",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Public Administration"
+      ],
+      "status": "no_snapshot",
+      "order": 40
+    },
+    {
+      "url": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+      "title": "Master of Arts in Buddhist Studies",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Buddhist Studies"
+      ],
+      "status": "no_snapshot",
+      "order": 41
+    },
+    {
+      "url": "https://ditrindia.com/master-of-arts-in-education/",
+      "title": "Master of Arts in Education",
+      "category": "Distance Courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Education"
+      ],
+      "status": "no_snapshot",
+      "order": 42
+    },
+    {
+      "url": "https://ditrindia.com/llb/",
+      "title": "LLB",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Law",
+        "LLB"
+      ],
+      "status": "no_snapshot",
+      "order": 43
+    },
+    {
+      "url": "https://ditrindia.com/ba-llb/",
+      "title": "BA LLB",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Law",
+        "BA LLB"
+      ],
+      "status": "captured",
+      "order": 44
+    },
+    {
+      "url": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+      "title": "B.Ed or Bachelor of Education",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "B.Ed or Bachelor of Education"
+      ],
+      "status": "captured",
+      "order": 45
+    },
+    {
+      "url": "https://ditrindia.com/junior-basic-training-or-jbt/",
+      "title": "Junior Basic Training or JBT",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "Junior Basic Training or JBT"
+      ],
+      "status": "no_snapshot",
+      "order": 46
+    },
+    {
+      "url": "https://ditrindia.com/basic-training-certificate-btc/",
+      "title": "Basic Training Certificate (BTC)",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "Basic Training Certificate (BTC)"
+      ],
+      "status": "captured",
+      "order": 47
+    },
+    {
+      "url": "https://ditrindia.com/diet/",
+      "title": "DIET",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "DIET"
+      ],
+      "status": "no_readable_academic_blocks",
+      "order": 48
+    },
+    {
+      "url": "https://ditrindia.com/d-el-ed/",
+      "title": "D.El.Ed.",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "D.El.Ed."
+      ],
+      "status": "captured",
+      "order": 49
+    },
+    {
+      "url": "https://ditrindia.com/ba/",
+      "title": "BA",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "UG",
+        "BA"
+      ],
+      "status": "captured",
+      "order": 50
+    },
+    {
+      "url": "https://ditrindia.com/b-com/",
+      "title": "B COM",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "UG",
+        "B COM"
+      ],
+      "status": "captured",
+      "order": 51
+    },
+    {
+      "url": "https://ditrindia.com/ma/",
+      "title": "MA",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "PG",
+        "MA"
+      ],
+      "status": "no_snapshot",
+      "order": 52
+    },
+    {
+      "url": "https://ditrindia.com/m-com/",
+      "title": "M COM",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "PG",
+        "M COM"
+      ],
+      "status": "no_snapshot",
+      "order": 53
+    },
+    {
+      "url": "https://ditrindia.com/business-management/",
+      "title": "Business Management",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management"
+      ],
+      "status": "captured",
+      "order": 54
+    },
+    {
+      "url": "https://ditrindia.com/hotel-management/",
+      "title": "Hotel Management",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management"
+      ],
+      "status": "no_snapshot",
+      "order": 55
+    },
+    {
+      "url": "https://ditrindia.com/airline-hosipitality/",
+      "title": "Airline & Hosipitality",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Airline & Hosipitality"
+      ],
+      "status": "captured",
+      "order": 56
+    },
+    {
+      "url": "https://ditrindia.com/fire-safety-management/",
+      "title": "Fire & Safety Management",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management"
+      ],
+      "status": "no_snapshot",
+      "order": 57
+    },
+    {
+      "url": "https://ditrindia.com/engineering/",
+      "title": "Polytechnic & B.Tech",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech"
+      ],
+      "status": "no_snapshot",
+      "order": 58
+    },
+    {
+      "url": "https://ditrindia.com/information-techonology/",
+      "title": "Information Techonology",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology"
+      ],
+      "status": "no_snapshot",
+      "order": 59
+    },
+    {
+      "url": "https://ditrindia.com/pgdca/",
+      "title": "PGDCA",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "PGDCA"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "PGDCA",
+      "order": 60
+    },
+    {
+      "url": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+      "title": "BCA (Bachelor in Computer Applications)",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "BCA (Bachelor in Computer Applications)"
+      ],
+      "status": "captured",
+      "order": 61
+    },
+    {
+      "url": "https://ditrindia.com/bsc-cs/",
+      "title": "B.Sc CS",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "B.Sc CS"
+      ],
+      "status": "captured",
+      "order": 62
+    },
+    {
+      "url": "https://ditrindia.com/mca/",
+      "title": "MCA",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "MCA"
+      ],
+      "status": "no_snapshot",
+      "order": 63
+    },
+    {
+      "url": "https://ditrindia.com/msc-cs/",
+      "title": "M.Sc Cs",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "M.Sc Cs"
+      ],
+      "status": "no_snapshot",
+      "order": 64
+    },
+    {
+      "url": "https://ditrindia.com/pdjmc/",
+      "title": "PDJMC",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "PDJMC"
+      ],
+      "status": "no_snapshot",
+      "order": 65
+    },
+    {
+      "url": "https://ditrindia.com/pgdca-course/",
+      "title": "PGDCA",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "PGDCA"
+      ],
+      "status": "no_snapshot",
+      "name_variant_group": "PGDCA",
+      "order": 66
+    },
+    {
+      "url": "https://ditrindia.com/mlisc/",
+      "title": "MLISC",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Techonology",
+        "MLISC"
+      ],
+      "status": "no_snapshot",
+      "order": 67
+    },
+    {
+      "url": "https://ditrindia.com/fashion-technology/",
+      "title": "Fashion Technology",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology"
+      ],
+      "status": "no_snapshot",
+      "order": 68
+    },
+    {
+      "url": "https://ditrindia.com/interior-designing/",
+      "title": "Interior Designing",
+      "category": "Other Courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing"
+      ],
+      "status": "no_snapshot",
+      "order": 69
+    }
+  ],
+  "syllabi": [
+    {
+      "url": "https://ditrindia.com/mba/",
+      "title": "MBA",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Syllabus",
+        "Management",
+        "MBA"
+      ],
+      "status": "no_snapshot"
+    },
+    {
+      "url": "https://ditrindia.com/chcwm/",
+      "title": "CHCWM",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Syllabus",
+        "Management",
+        "CHCWM"
+      ],
+      "status": "captured"
+    },
+    {
+      "url": "https://ditrindia.com/pgdipr/",
+      "title": "PGDIPR",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Syllabus",
+        "Management",
+        "PGDIPR"
+      ],
+      "status": "no_snapshot"
+    },
+    {
+      "url": "https://ditrindia.com/pgdppm/",
+      "title": "PGDPPM",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Syllabus",
+        "Management",
+        "PGDPPM"
+      ],
+      "status": "no_snapshot"
+    },
+    {
+      "url": "https://ditrindia.com/pgdhhm/",
+      "title": "PGDHHM",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Syllabus",
+        "Management",
+        "PGDHHM"
+      ],
+      "status": "no_snapshot"
+    }
+  ],
+  "institutional": [
+    {
+      "url": "https://ditrindia.com/contact-us/",
+      "title": "Contact us",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Contact us"
+      ],
+      "status": "captured"
+    },
+    {
+      "url": "https://ditrindia.com/affliation/",
+      "title": "Affliation",
+      "category": "More",
+      "hierarchy": [
+        "More",
+        "Affliation"
+      ],
+      "status": "captured"
+    }
+  ],
+  "supplemental": [
+    {
+      "url": "https://ditrindia.com/pg-diploma-in-drug-regulatory-affairs/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in drug regulatory affairs"
+    },
+    {
+      "url": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in maternal and child health"
+    },
+    {
+      "url": "https://ditrindia.com/pg-diploma-in-geriatric-medicine/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in geriatric medicine"
+    },
+    {
+      "url": "https://ditrindia.com/pharmacist/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot"
+    },
+    {
+      "url": "https://ditrindia.com/pgdgm-pg-diploma-in-geriatric-medicine/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in geriatric medicine"
+    },
+    {
+      "url": "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in drug regulatory affairs"
+    },
+    {
+      "url": "https://ditrindia.com/apply-for-admission/",
+      "title": "Apply for Admission",
+      "category": "Admissions",
+      "hierarchy": [],
+      "status": "no_readable_academic_blocks"
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biochemistry-2/",
+      "title": "B.Sc. (Biochemistry)",
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Biochemistry"
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biotechnology-2/",
+      "title": "B.Sc. (Biotechnology)",
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Biotechnology"
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-microbiology-2/",
+      "title": "B.Sc. (Microbiology)",
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "captured",
+      "name_variant_group": "B.Sc. Microbiology"
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-biochemistry-3/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Biochemistry"
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-biochemistry-2/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Biochemistry"
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-biotechnology-2/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Biotechnology"
+    },
+    {
+      "url": "https://ditrindia.com/m-sc-microbiology-2/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "M.Sc. Microbiology"
+    },
+    {
+      "url": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health-2/",
+      "title": null,
+      "category": "Related academics (not in course menu)",
+      "hierarchy": [],
+      "status": "no_snapshot",
+      "name_variant_group": "PG diploma in maternal and child health"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ditrindia.com/",
+      "title": "DITR India - Technical & Professional Courses in Delhi Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/about-us-1/",
+      "title": "About Us 1 - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/about-us-2/",
+      "title": "About Us 2 - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/about-us-3/",
+      "title": "About Us 3 - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/admission-open-2026-27-at-ditr-india-apply-now-for-career-focused-programs/",
+      "title": "Admission Open 2026-27 at DITR INDIA: Apply Now Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/admission-open-2026-top-b-pharma-colleges-in-delhi-d-pharma-colleges-in-delhi/",
+      "title": "Top B Pharma Colleges in Delhi & D Pharma Colleges in Delhi Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/admission-open-for-diet-courses-in-delhi-start-your-teaching-career/",
+      "title": "Admission Open for DIET Courses in Delhi Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/affliation/",
+      "title": "Affliation - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/airline-hosipitality/",
+      "title": "Airline & Hosipitality - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/apply-for-admission/",
+      "title": "Apply for Admission - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+      "title": "Accredited ANM Colleges in Delhi - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-com/",
+      "title": "B. COM - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+      "title": "Trusted BEd Colleges in Delhi - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-pharma/",
+      "title": "Find Top B Pharma Colleges in Delhi - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biochemistry-2/",
+      "title": "B.Sc. (Biochemistry) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biochemistry/",
+      "title": "B.Sc. (Biochemistry) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biotechnology-2/",
+      "title": "B.Sc. (Biotechnology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-biotechnology/",
+      "title": "B.Sc. (Biotechnology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-microbiology-2/",
+      "title": "B.Sc. (Microbiology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-microbiology/",
+      "title": "B.Sc. (Microbiology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/b-sc-nursing/",
+      "title": "BSc Nursing Colleges in Delhi - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/ba-llb/",
+      "title": "BA LLB - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/ba/",
+      "title": "BA - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-arts-ba/",
+      "title": "BA Colleges in Delhi | Top Arts Colleges 2026 – DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+      "title": "Bachelor of Arts in Journalism and Mass Communication - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+      "title": "Bachelor of Business Administration (BBA) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+      "title": "BCom Colleges in Delhi – DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-commerce-honors/",
+      "title": "Bachelor of Commerce (Honors) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+      "title": "Bachelor of Library and Information Science (BLIS) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/basic-training-certificate-btc/",
+      "title": "Basic Training Certificate (BTC) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+      "title": "BCA (Bachelor in Computer Applications) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bcom-colleges-in-delhi-admission-fees-eligibility-career-opportunities/",
+      "title": "BCom Colleges in Delhi: Admission, Fees, Eligibility & Career Opportunities - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/become_a_teacher/",
+      "title": "Become an Instructor - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-b-com-college-in-delhi-ncr-2026-fees-placement-admission-guide/",
+      "title": "Best B.Com College in Delhi: Fees, Placement & Admission Guide Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-b-ed-colleges-in-delhi-ncr/",
+      "title": "Best B.Ed Colleges in Delhi NCR (2026) Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-ba-colleges-in-delhi-2026-a-complete-guide-to-courses-fees-admission/",
+      "title": "Best BA Colleges in Delhi 2026: Fees, Admission & Career Guide Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-bsc-nursing-colleges-in-delhi-for-quality-healthcare-education/",
+      "title": "Best BSc Nursing Colleges in Delhi for Quality Healthcare Education Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-colleges-in-delhi-for-mca-top-institutes-for-quality-education-in-2026/",
+      "title": "Best MCA Colleges in Delhi 2026 - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-colleges-in-delhi-how-to-choose-the-right-institute-for-your-future/",
+      "title": "Best Colleges in Delhi: How to Choose the Right Institute for Your Future Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-ma-colleges-in-delhi-for-admission-2026-apply-now/",
+      "title": "Best MA Colleges in Delhi for Admission 2026 – Apply Now Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-mba-colleges-in-delhi-fees-admissions-2026-ranking-courses-placements/",
+      "title": "Best MBA Colleges in Delhi 2026: Fee, Ranking & Placements Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/best-mca-colleges-in-delhi-ncr-a-complete-2026-guide/",
+      "title": "Best MCA Colleges in Delhi NCR (2026 Guide) Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/blog/",
+      "title": "Blog - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+      "title": "Top Rated BMLT Colleges in Delhi - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+      "title": "BOOT (Bachelor of Optometry and Ophthalmic Technology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+      "title": "BOT (Bachelor of Occupational Therapy) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+      "title": "BRT (Bachelor of Radiation Technology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/bsc-cs/",
+      "title": "BSc CS - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/business-coach/",
+      "title": "Home Business Coach - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/business-management/",
+      "title": "Business Management - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/category/education/",
+      "title": "Education Archives - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/category/learning/",
+      "title": "Learning Archives - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/chcwm/",
+      "title": "CHCWM - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/coming-soon/",
+      "title": "Coming Soon - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/",
+      "title": "Component - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/about-us/",
+      "title": "About Us - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/accordion/",
+      "title": "Accordion - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/brand/",
+      "title": "Brand - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/categories/",
+      "title": "Categories - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/counterup/",
+      "title": "Counterup - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/cta/",
+      "title": "CTA - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/features/",
+      "title": "Features - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/footer/",
+      "title": "Footer - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/hero-area/",
+      "title": "Hero Area - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/latest-work/",
+      "title": "Latest Work - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/other-sections/",
+      "title": "Other Sections - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/services/",
+      "title": "Services - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/team-members/",
+      "title": "Team Members - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/testimonials/",
+      "title": "Testimonials - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/video-popup/",
+      "title": "Video Popup - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/component/why-choose/",
+      "title": "Why Choose - Delhi Institute of Technology & Research",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/contact-me/",
+      "title": "Contact Me - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/contact-us-2/",
+      "title": "Contact Us - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/contact-us/",
+      "title": "Contact us - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/course-filter-category/",
+      "title": "Course Filter Category - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/course-filter-sidebar-left/",
+      "title": "Course Filter Sidebar Left - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/course-filter-sidebar-right/",
+      "title": "Course Filter Sidebar Right - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/courses-2/",
+      "title": "Courses Archive - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/courses/",
+      "title": "All Courses - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/d-el-ed/",
+      "title": "D.El.Ed. - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/d-pharma/",
+      "title": "Best D Pharma Colleges in Delhi - Top Institutes – DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "title": "DECG (Diploma in ECG Technology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/diet/",
+      "title": "DIET - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/digital-marketing/",
+      "title": "Home Digital Marketing - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "title": "Best DMLT Colleges in Delhi List - DITR INDIA Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+      "title": "Diploma In Operation Theatre Technology - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "title": "Diploma in Radiography Technology - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/distant-learning/",
+      "title": "Home Distant Learning - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/ditrindia/",
+      "title": "DITRINDIA - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "title": "DOT (Diploma in Ophthalmic Technology) - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/",
+      "title": "Footers Archive - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-common-2/",
+      "title": "Footer Common - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-common/",
+      "title": "Footer Common - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-digital-marketing-2/",
+      "title": "Footer Digital Marketing - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-digital-marketing/",
+      "title": "Footer Digital Marketing - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-gym-training-2/",
+      "title": "Footer Gym Training - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-gym-training/",
+      "title": "Footer Gym Training - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-health-2/",
+      "title": "Footer Health - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-health/",
+      "title": "Footer Health - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-kindergarten-2/",
+      "title": "Footer Kindergarten - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-kindergarten/",
+      "title": "Footer Kindergarten - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-kitchen-2/",
+      "title": "Footer Kitchen - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-kitchen/",
+      "title": "Footer Kitchen - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-main-2/",
+      "title": "Footer Main - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-main/",
+      "title": "Footer Main - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-online-art-2/",
+      "title": "Footer Online Art - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-online-art/",
+      "title": "Footer Online Art - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-photography-2/",
+      "title": "Footer Photography - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-photography/",
+      "title": "Footer Photography - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-quran-learning-2/",
+      "title": "Footer Quran Learning - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-quran-learning/",
+      "title": "Footer Quran Learning - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-sales-coach-2/",
+      "title": "Footer Sales Coach - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-sales-coach/",
+      "title": "Footer Sales Coach - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-university-2/",
+      "title": "Footer University - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_footer/footer-university/",
+      "title": "Footer University - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    },
+    {
+      "url": "https://ditrindia.com/edublink_megamenu/home-pages-mega-menu/",
+      "title": "Home Pages Mega Menu - Delhi Institute of Technology & Research Login Toggle & DateTime Header",
+      "status": 200
+    }
+  ],
+  "uncaptured_sitemap_urls": [
+    "https://ditrindia.com/edublink_footer/footer-yoga-2/",
+    "https://ditrindia.com/edublink_footer/footer-yoga/",
+    "https://ditrindia.com/edublink_megamenu/courses-mega-menu/",
+    "https://ditrindia.com/edublink_megamenu/home-pages-mega-menu-2/",
+    "https://ditrindia.com/edublink_megamenu/inner-pages-mega-menu/",
+    "https://ditrindia.com/elementor-hf/header/",
+    "https://ditrindia.com/engineering/",
+    "https://ditrindia.com/event-style-1/",
+    "https://ditrindia.com/faqs/",
+    "https://ditrindia.com/fashion-technology/",
+    "https://ditrindia.com/fire-safety-management/",
+    "https://ditrindia.com/forgot-password/",
+    "https://ditrindia.com/gallery-grid/",
+    "https://ditrindia.com/gallery-masonry/",
+    "https://ditrindia.com/gnm-colleges-in-delhi-admission-open-2026/",
+    "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+    "https://ditrindia.com/gym-training/",
+    "https://ditrindia.com/health-coach/",
+    "https://ditrindia.com/home/",
+    "https://ditrindia.com/hotel-management/",
+    "https://ditrindia.com/how-to-choose-the-right-msc-nursing-colleges-in-delhi-for-your-career/",
+    "https://ditrindia.com/information-techonology/",
+    "https://ditrindia.com/instructor-1/",
+    "https://ditrindia.com/instructor-2-2/",
+    "https://ditrindia.com/instructor-2/",
+    "https://ditrindia.com/instructor-3/",
+    "https://ditrindia.com/instructor-details/",
+    "https://ditrindia.com/instructor/",
+    "https://ditrindia.com/instructors-2/",
+    "https://ditrindia.com/instructors/",
+    "https://ditrindia.com/interior-designing/",
+    "https://ditrindia.com/junior-basic-training-or-jbt/",
+    "https://ditrindia.com/kindergarten/",
+    "https://ditrindia.com/kitchen-coach/",
+    "https://ditrindia.com/language-academy/",
+    "https://ditrindia.com/llb/",
+    "https://ditrindia.com/lp-become-a-teacher/",
+    "https://ditrindia.com/lp-checkout-2/",
+    "https://ditrindia.com/lp-checkout/",
+    "https://ditrindia.com/lp-profile-2/",
+    "https://ditrindia.com/lp-profile/",
+    "https://ditrindia.com/lp-term-conditions/",
+    "https://ditrindia.com/m-com/",
+    "https://ditrindia.com/m-sc-biochemistry-2/",
+    "https://ditrindia.com/m-sc-biochemistry-3/",
+    "https://ditrindia.com/m-sc-biochemistry/",
+    "https://ditrindia.com/m-sc-biotechnology-2/",
+    "https://ditrindia.com/m-sc-biotechnology/",
+    "https://ditrindia.com/m-sc-microbiology-2/",
+    "https://ditrindia.com/m-sc-microbiology/",
+    "https://ditrindia.com/m-sc-nursing/",
+    "https://ditrindia.com/ma-colleges-in-delhi-and-b-pharma-colleges-in-delhi-courses-admission-career-opportunities/",
+    "https://ditrindia.com/ma-courses-in-delhi-specialisations-eligibility-and-scope/",
+    "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+    "https://ditrindia.com/ma/",
+    "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+    "https://ditrindia.com/master-of-arts-in-education/",
+    "https://ditrindia.com/master-of-arts-in-home-science/",
+    "https://ditrindia.com/master-of-arts-in-public-administration/",
+    "https://ditrindia.com/master-of-arts-ma/",
+    "https://ditrindia.com/master-of-business-administration/",
+    "https://ditrindia.com/master-of-commerce-m-com/",
+    "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+    "https://ditrindia.com/master-of-occupational-therapy/",
+    "https://ditrindia.com/mba/",
+    "https://ditrindia.com/mca/",
+    "https://ditrindia.com/mlisc/",
+    "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+    "https://ditrindia.com/modern-schooling/",
+    "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+    "https://ditrindia.com/mot-master-of-occupational-therapy/",
+    "https://ditrindia.com/motivation/",
+    "https://ditrindia.com/mrt-master-of-radiation-technology/",
+    "https://ditrindia.com/msc-cs/",
+    "https://ditrindia.com/online-academy/",
+    "https://ditrindia.com/online-art/",
+    "https://ditrindia.com/pdjmc/",
+    "https://ditrindia.com/pg-diploma-in-drug-regulatory-affairs/",
+    "https://ditrindia.com/pg-diploma-in-geriatric-medicine/",
+    "https://ditrindia.com/pg-diploma-in-maternal-and-child-health-2/",
+    "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+    "https://ditrindia.com/pgdca-course/",
+    "https://ditrindia.com/pgdca/",
+    "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+    "https://ditrindia.com/pgdgm-pg-diploma-in-geriatric-medicine/",
+    "https://ditrindia.com/pgdhhm/",
+    "https://ditrindia.com/pgdipr/",
+    "https://ditrindia.com/pgdppm/",
+    "https://ditrindia.com/pharmacist/",
+    "https://ditrindia.com/photography/",
+    "https://ditrindia.com/post-basic-b-sc-nursing/",
+    "https://ditrindia.com/pricing-table/",
+    "https://ditrindia.com/privacy-policy-2/",
+    "https://ditrindia.com/privacy-policy/",
+    "https://ditrindia.com/programming/",
+    "https://ditrindia.com/purchase-guide/",
+    "https://ditrindia.com/quran-learning/",
+    "https://ditrindia.com/remote-training/",
+    "https://ditrindia.com/reset-password/",
+    "https://ditrindia.com/run/",
+    "https://ditrindia.com/sales-coach/",
+    "https://ditrindia.com/shop/",
+    "https://ditrindia.com/tag/b-com-college-in-delhi-ncr/",
+    "https://ditrindia.com/tag/b-com-college-in-delhi/",
+    "https://ditrindia.com/tag/b-ed-admission-in-delhi/",
+    "https://ditrindia.com/tag/b-ed-colleges-in-delhi/",
+    "https://ditrindia.com/tag/b-pharma-college-in-delhi/",
+    "https://ditrindia.com/tag/b-pharma-colleges-in-delhi/",
+    "https://ditrindia.com/tag/ba-llb-colleges-in-delhi/",
+    "https://ditrindia.com/tag/bcom-colleges-in-delhi/",
+    "https://ditrindia.com/tag/best-bcom-colleges-in-delhi/",
+    "https://ditrindia.com/tag/d-pharma-colleges-in-delhi/",
+    "https://ditrindia.com/tag/dmlt-colleges-in-delhi/",
+    "https://ditrindia.com/tag/good-mba-colleges-in-delhi/",
+    "https://ditrindia.com/tag/ma-colleges-in-delhi/",
+    "https://ditrindia.com/tag/mba-colleges-in-delhi/",
+    "https://ditrindia.com/tag/mca-colleges-in-delhi/",
+    "https://ditrindia.com/term_conditions/",
+    "https://ditrindia.com/terms-condition/",
+    "https://ditrindia.com/top-10-bcom-colleges-in-delhi-ncr-2026-fees-admission-placement-guide/",
+    "https://ditrindia.com/top-10-good-mba-colleges-in-delhi-for-the-2026-2027-academic-year/",
+    "https://ditrindia.com/top-anm-colleges-in-delhi-for-nursing-education-and-career-growth/",
+    "https://ditrindia.com/top-b-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide/",
+    "https://ditrindia.com/top-bsc-nursing-colleges-in-delhi-ncr-fees-seats-eligibility-2026-guide/",
+    "https://ditrindia.com/top-d-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide/",
+    "https://ditrindia.com/top-good-mba-colleges-in-delhi-for-mba-aspirants/",
+    "https://ditrindia.com/top-law-entrance-exams-to-clear-for-llb-colleges-in-delhi/",
+    "https://ditrindia.com/top-llb-colleges-in-delhi-that-can-shape-your-legal-career/",
+    "https://ditrindia.com/top-pharmacy-college-in-delhi-ncr-2026-your-complete-guide-to-b-pharma-d-pharma-admissions/",
+    "https://ditrindia.com/top-ranked-llb-colleges-in-delhi-everything-you-need-to-know-before-admission/",
+    "https://ditrindia.com/university/",
+    "https://ditrindia.com/user-account/",
+    "https://ditrindia.com/user-login/",
+    "https://ditrindia.com/user-register/",
+    "https://ditrindia.com/what-should-you-look-for-when-comparing-mba-colleges-of-delhi/",
+    "https://ditrindia.com/why-choose-diet-courses-in-delhi-for-teacher-training/",
+    "https://ditrindia.com/yoga-instructor/"
+  ]
+}
